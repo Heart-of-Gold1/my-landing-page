@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blessing Chukwuoha – Quality Analyst</title>
+<meta name="claude:search" content="Personal landing page and online CV for Chukwuoha Uchechi Blessing, a Quality Analyst from Port Harcourt, Nigeria. Shows skills, a work history in depot and dispatch operations, education, and contact links. Green and white design with light and dark modes. Similar to an online resume or portfolio site.">
+<meta name="description" content="Online CV of Chukwuoha Uchechi Blessing, Quality Analyst with 10+ years in safety-critical operations.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap">
+<style>
+:root{--bg:#F6F9F8;--surface:#FFFFFF;--ink:#10211E;--muted:#455A58;--line:#D3E0DD;--accent:#0F766E;--accent-ink:#FFFFFF;--hdr:#0F766E;--hdr-ink:#FFFFFF;--tint:#E3F1EE;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1514;--surface:#13211F;--ink:#E8F1EF;--muted:#9DB4B0;--line:#254039;--accent:#5EEAD4;--accent-ink:#06201C;--hdr:#0A3A35;--hdr-ink:#E8F1EF;--tint:#163330;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1514;--surface:#13211F;--ink:#E8F1EF;--muted:#9DB4B0;--line:#254039;--accent:#5EEAD4;--accent-ink:#06201C;--hdr:#0A3A35;--hdr-ink:#E8F1EF;--tint:#163330;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hdr);z-index:10}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--surface);color:var(--ink);padding:12px 16px;z-index:20}
+.skip:focus{left:8px;top:8px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--hdr);color:var(--hdr-ink)}
+.bar{max-width:1100px;margin:0 auto;padding:12px 24px;display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between;align-items:center}
+.brand{font-weight:800;letter-spacing:.05em;color:inherit;text-decoration:none}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 8px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:inherit;text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.hero{padding:80px 0 64px}
+.eyebrow{margin:0 0 16px;color:var(--accent);font-weight:700;letter-spacing:.12em;font-size:14px;text-transform:uppercase}
+h1{margin:0 0 24px;font-size:clamp(38px,7vw,68px);line-height:1.05;font-weight:800;letter-spacing:-.02em;max-width:14em}
+.lead{margin:0 0 32px;font-size:clamp(18px,2.4vw,21px);color:var(--muted);max-width:42em}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.pri{background:var(--accent);color:var(--accent-ink)}
+.btn.sec{background:transparent;color:var(--accent)}
+.btn:hover{filter:brightness(1.08)}
+.stats{list-style:none;margin:48px 0 0;padding:28px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:20px 56px}
+.stats strong{display:block;font-size:clamp(22px,3.4vw,30px);font-weight:800;color:var(--accent)}
+.stats span{color:var(--muted);font-size:15px}
+section{padding:56px 0}
+.alt{background:var(--tint)}
+h2{margin:0 0 28px;font-size:clamp(26px,4vw,34px);letter-spacing:-.01em}
+h3{margin:0;font-size:18px}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{color:var(--accent);margin-bottom:8px}
+.card p{margin:0;color:var(--muted)}
+#education .card h3{color:var(--ink)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job h3{font-size:21px;margin-bottom:6px}
+.co{margin:0 0 2px;font-weight:600}
+.dt{margin:0;color:var(--muted);font-size:15px}
+.job ul{margin:0;padding-left:20px;color:var(--muted)}
+.job li{margin:0 0 8px}
+@media (max-width:720px){.job{grid-template-columns:1fr}.hero{padding:56px 0 48px}}
+footer{background:var(--hdr);color:var(--hdr-ink);padding:56px 0 40px}
+footer h2{margin-bottom:12px}
+footer p{margin:0 0 20px;max-width:40em}
+footer a{color:inherit;display:inline-block;padding:6px 0;overflow-wrap:anywhere}
+.small{margin-top:32px;font-size:14px;opacity:.85}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.btns,.skip{display:none}body{background:#fff;color:#000}section,.hero{padding:20px 0}.alt{background:none}footer{background:none;color:#000}.card{break-inside:avoid}.job{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="bar">
+<a class="brand" href="#top">C. U. BLESSING</a>
+<nav aria-label="Primary"><ul>
+<li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap hero" id="top">
+<p class="eyebrow">Quality Analyst · Port Harcourt, Nigeria</p>
+<h1>Chukwuoha Uchechi Blessing</h1>
+<p class="lead">Detail-oriented professional with 10+ years in process-driven, safety-critical operations. I verify work against specifications, reconcile data, spot discrepancies and recommend process improvements.</p>
+<div class="btns">
+<a class="btn pri" href="mailto:uchechichukwuoha@gmail.com">Email me</a>
+<a class="btn sec" href="https://linkedin.com/in/blessing-chukwuoha-138394a2">LinkedIn</a>
+<a class="btn sec" href="https://github.com/Heart-of-Gold1">GitHub</a>
+</div>
+<ul class="stats">
+<li><strong>10+ years</strong><span>in safety-critical operations</span></li>
+<li><strong>B.Sc.</strong><span>Computer Science, NOUN</span></li>
+<li><strong>Excel · Power BI · SQL</strong><span>for validation and reporting</span></li>
+</ul>
+</div>
+<section id="skills" class="alt" aria-labelledby="h-skills"><div class="wrap">
+<h2 id="h-skills">Skills</h2>
+<ul class="grid"><li class="card"><h3>Quality &amp; audit</h3><p>Quality checks, documentation review and audit readiness.</p></li><li class="card"><h3>Data &amp; analysis</h3><p>Data validation and reconciliation; root-cause analysis; process improvement.</p></li><li class="card"><h3>Tools</h3><p>Excel (pivot tables, lookups), Power BI, SQL and Go (foundational), Microsoft Office.</p></li><li class="card"><h3>Safety &amp; reporting</h3><p>HSE compliance, incident reporting, clear reporting and teamwork.</p></li></ul>
+</div></section>
+<section id="experience" aria-labelledby="h-exp"><div class="wrap">
+<h2 id="h-exp">Experience</h2>
+<article class="job"><div class="meta"><h3>Depot Representative</h3><p class="co">Propet Oil and Gas Limited, Port Harcourt</p><p class="dt">Jan 2025 – Dec 2025</p></div><ul><li>Verified loaded quantities against programmed quantities and reported variances and document errors.</li><li>Kept accurate records of truck programs, volumes and daily loading activity.</li><li>Monitored loading against operating procedures and HSE requirements.</li></ul></article>
+<article class="job"><div class="meta"><h3>Dispatch Officer</h3><p class="co">Stockgap Fuels Limited, Port Harcourt</p><p class="dt">Nov 2021 – Feb 2024</p></div><ul><li>Checked dispatch documents (waybills, manifests, safety clearances) for accuracy, improving traceability and audit readiness.</li><li>Maintained the operations database so management had reliable, real-time load data.</li><li>Spotted recurring workflow issues and introduced pre-load readiness checks that reduced delays.</li></ul></article>
+<article class="job"><div class="meta"><h3>Scheduling Officer</h3><p class="co">Stockgap Fuels Limited, Port Harcourt</p><p class="dt">Mar 2020 – Nov 2021</p></div><ul><li>Verified documents and safety permits before loading and escalated non-compliances.</li><li>Reconciled programmed and loaded volumes, investigating discrepancies to protect inventory and billing accuracy.</li></ul></article>
+<article class="job"><div class="meta"><h3>Marketing Officer</h3><p class="co">Shorelink Oil &amp; Gas Services Nigeria Limited, Port Harcourt</p><p class="dt">Nov 2016 – Mar 2020</p></div><ul><li>Prepared market pricing and trend reports for senior management and handled customer enquiries.</li></ul></article>
+<article class="job"><div class="meta"><h3>Front Desk Officer</h3><p class="co">Shorelink Oil &amp; Gas Services Nigeria Limited, Port Harcourt</p><p class="dt">Feb 2013 – Nov 2016</p></div><ul><li>Handled documentation, filing, data entry and office administration.</li></ul></article>
+</div></section>
+<section id="education" class="alt" aria-labelledby="h-edu"><div class="wrap">
+<h2 id="h-edu">Education &amp; certifications</h2>
+<ul class="grid"><li class="card"><h3>B.Sc. Computer Science</h3><p>National Open University of Nigeria · 2024</p></li><li class="card"><h3>Excel Skills for Business: Intermediate I</h3><p>Coursera · 2023</p></li><li class="card"><h3>Administrative Assistant &amp; Front Desk Management</h3><p>Ciel Consulting · 2022</p></li></ul>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Let’s work together</h2>
+<p>I’m seeking a Quality Analyst role. References available upon request.</p>
+<a href="mailto:uchechichukwuoha@gmail.com">uchechichukwuoha@gmail.com</a><br>
+<a href="tel:+2349131001776">+234 913 100 1776</a><br>
+<a href="https://linkedin.com/in/blessing-chukwuoha-138394a2">linkedin.com/in/blessing-chukwuoha-138394a2</a><br>
+<a href="https://github.com/Heart-of-Gold1">github.com/Heart-of-Gold1</a>
+<p class="small">© 2026 Chukwuoha Uchechi Blessing</p>
+</div></footer>
+</body>
+</html>
